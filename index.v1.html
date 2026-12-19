@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c0a">
+  <title>One Vision Tattoo — Tatuaje de autor en Monterrey</title>
+  <meta name="description" content="One Vision Tattoo — tatuaje de autor en Monterrey. Encuentra tu estilo, conoce al equipo y cuéntanos tu idea.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="One Vision Tattoo — Monterrey">
+  <meta property="og:description" content="Una idea. Cuatro miradas. Una pieza que se queda contigo.">
+  <meta property="og:locale" content="es_MX">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 64'%3E%3Crect width='120' height='64' rx='10' fill='%230b0c0a'/%3E%3Cpath d='M10 32C25 14 41 8 60 8s35 6 50 24C95 50 79 56 60 56S25 50 10 32Z' stroke='%2392ff00' stroke-width='6' fill='none'/%3E%3Ccircle cx='60' cy='32' r='13' fill='%2392ff00'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Pirata+One&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TattooParlor",
+    "name": "One Vision Tattoo",
+    "email": "hola@onevisiontattoo.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Paseo de los Leones 2330",
+      "postalCode": "64610",
+      "addressLocality": "Monterrey",
+      "addressRegion": "N.L.",
+      "addressCountry": "MX"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 25.711334, "longitude": -100.376816 }
+  }
+  </script>
+  <style>
+    :root{
+      --black:#0b0c0a;--black2:#11120f;--black3:#1a1b17;--white:#f5f4ef;--paper:#ecebe4;
+      --muted:#a8aaa1;--muted2:#7d7f77;--green:#92ff00;--green-ink:#4c7a00;
+      --line:rgba(245,244,239,.14);--line-strong:rgba(245,244,239,.28);
+      --display:'Barlow Condensed',Impact,sans-serif;--body:'DM Sans',Arial,sans-serif;--goth:'Pirata One',Georgia,serif;
+      --wrap:1240px;--gutter:24px;--ease:cubic-bezier(.2,.7,.1,1);--header:76px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 12px);-webkit-text-size-adjust:100%}
+    body{margin:0;background:var(--black);color:var(--white);font:16px/1.6 var(--body);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+    body.lock{overflow:hidden}
+    img,svg{display:block;max-width:100%}
+    a{color:inherit}
+    button,input,textarea,select{font:inherit;color:inherit}
+    button,a,label{-webkit-tap-highlight-color:transparent}
+    :focus-visible{outline:2px solid var(--green);outline-offset:4px;border-radius:2px}
+    ::selection{background:var(--green);color:var(--black)}
+    body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.87' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+    .skip{position:fixed;left:16px;top:-60px;z-index:100;background:var(--green);color:var(--black);padding:12px 18px;font-weight:700;text-decoration:none;transition:top .2s}
+    .skip:focus{top:12px}
+
+    /* ---------- Primitives ---------- */
+    .wrap{width:min(calc(100% - var(--gutter)*2),var(--wrap));margin-inline:auto}
+    .eyebrow{display:flex;align-items:center;gap:12px;color:var(--green);font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+    .eyebrow .idx{font-family:var(--display);font-size:13px;letter-spacing:.08em;opacity:.75}
+    .eyebrow:before{content:"";width:24px;height:1px;background:currentColor}
+    .display{font:800 clamp(52px,8.6vw,112px)/.86 var(--display);letter-spacing:-.035em;text-transform:uppercase;margin:18px 0 0;text-wrap:balance}
+    .display .serif{display:block;color:var(--green);font:400 .78em/1 var(--goth);letter-spacing:.015em;text-transform:none;margin-top:4px}
+    .subhead{max-width:440px;color:var(--muted);margin:0;font-size:16px;text-wrap:pretty}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:56px}
+    .btn{position:relative;display:inline-flex;justify-content:center;align-items:center;gap:12px;min-height:52px;padding:0 24px;background:var(--green);color:var(--black);border:1px solid var(--green);border-radius:999px;text-decoration:none;text-transform:uppercase;letter-spacing:.1em;font-size:12px;font-weight:700;cursor:pointer;overflow:hidden;isolation:isolate;transition:color .3s var(--ease),border-color .3s,transform .3s var(--ease)}
+    .btn:before{content:"";position:absolute;inset:0;z-index:-1;background:var(--black);transform:translateY(101%);transition:transform .4s var(--ease)}
+    .btn:hover{color:var(--green)}
+    .btn:hover:before{transform:none}
+    .btn:active{transform:scale(.97)}
+    .btn .ico{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--black);color:var(--green);font-size:12px;transition:transform .35s var(--ease),background .3s,color .3s}
+    .btn:hover .ico{transform:rotate(45deg);background:var(--green);color:var(--black)}
+    .btn.ghost{background:transparent;color:var(--white);border-color:var(--line-strong)}
+    .btn.ghost:before{background:var(--white)}
+    .btn.ghost:hover{color:var(--black);border-color:var(--white)}
+    .btn.ghost .ico{background:transparent;color:inherit;border:1px solid currentColor}
+    .btn.ghost:hover .ico{background:var(--black);color:var(--white);border-color:var(--black)}
+    .btn.dark{background:var(--black);color:var(--white);border-color:var(--black)}
+    .btn.dark:before{background:var(--white)}
+    .btn.dark:hover{color:var(--black)}
+    .btn.dark .ico{background:var(--green);color:var(--black)}
+    .btn.block{width:100%}
+
+    /* Reveal on scroll (only when JS is on) */
+    .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--d,0) * 90ms)}
+    .js .reveal.in{opacity:1;transform:none}
+
+    /* ---------- Header ---------- */
+    .progress{position:fixed;left:0;top:0;z-index:40;height:2px;width:100%;background:var(--green);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+    header{position:sticky;top:0;z-index:30;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+    header.scrolled{background:rgba(11,12,10,.82);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border-bottom-color:var(--line)}
+    .nav{height:var(--header);display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;position:relative;z-index:2}
+    .brand-icon{width:42px;color:var(--green)}
+    .brand-name{font:400 27px/.86 var(--goth);letter-spacing:.035em;color:var(--green)}
+    .brand-name small{display:block;margin-top:5px;font:700 8px/1 var(--body);letter-spacing:.28em;color:var(--white)}
+    .nav-links{display:flex;align-items:center;gap:6px}
+    .nav-links a:not(.btn){position:relative;font-size:12px;font-weight:500;text-decoration:none;color:#cfd0c8;letter-spacing:.08em;text-transform:uppercase;padding:10px 14px;border-radius:999px;transition:color .2s,background .2s}
+    .nav-links a .n{display:none}
+    .nav-links a:not(.btn):hover{color:var(--white);background:rgba(245,244,239,.06)}
+    .nav-links a[aria-current="true"]{color:var(--green)}
+    .nav-links a[aria-current="true"]:after{content:"";position:absolute;left:50%;bottom:3px;width:4px;height:4px;border-radius:50%;background:var(--green);transform:translateX(-50%)}
+    .nav-cta{min-height:44px;padding:0 8px 0 20px}
+    .menu{display:none;position:relative;z-index:2;width:48px;height:48px;border:1px solid var(--line-strong);border-radius:50%;background:transparent;cursor:pointer}
+    .menu span{position:absolute;left:14px;right:14px;height:1.5px;background:var(--white);transition:transform .35s var(--ease),top .35s var(--ease)}
+    .menu span:nth-child(1){top:19px}.menu span:nth-child(2){top:27px}
+    .menu[aria-expanded="true"] span:nth-child(1){top:23px;transform:rotate(45deg)}
+    .menu[aria-expanded="true"] span:nth-child(2){top:23px;transform:rotate(-45deg)}
+
+    /* ---------- Hero ---------- */
+    .hero{position:relative;min-height:min(820px,calc(100svh - var(--header)));display:grid;align-items:center;padding:64px 0 120px;overflow:hidden}
+    .hero:after{content:"";position:absolute;inset:0 0 0 40%;z-index:-1;background:radial-gradient(ellipse at 55% 45%,rgba(146,255,0,.13),transparent 55%)}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px}
+    .chip{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border:1px solid var(--line-strong);border-radius:999px;font-size:12px;color:#d6d7cf;letter-spacing:.04em}
+    .chip .dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(146,255,0,.6);animation:ping 2.2s infinite}
+    @keyframes ping{70%{box-shadow:0 0 0 9px rgba(146,255,0,0)}100%{box-shadow:0 0 0 0 rgba(146,255,0,0)}}
+    .hero h1{margin:26px 0 24px;font:900 clamp(78px,12.6vw,172px)/.78 var(--display);letter-spacing:-.055em;text-transform:uppercase}
+    .hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+    .hero h1 .line>span{display:block}
+    .js .hero h1 .line>span{transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+    .js .hero h1 .line:nth-child(2)>span{animation-delay:.1s}
+    .js .hero h1 .line:nth-child(3)>span{animation-delay:.2s}
+    @keyframes rise{to{transform:none}}
+    .hero h1 .vision{color:var(--green)}
+    .hero h1 .tattoo{font:400 .34em/1.1 var(--goth);letter-spacing:.04em;margin-top:12px;color:var(--white);text-transform:none}
+    .hero-copy{max-width:470px;color:#c6c7be;font-size:17px;margin:0;text-wrap:pretty}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+    .hero-proof{display:flex;flex-wrap:wrap;gap:10px 26px;margin:40px 0 0;padding:22px 0 0;border-top:1px solid var(--line);list-style:none;max-width:520px}
+    .hero-proof li{display:flex;align-items:center;gap:9px;font-size:13px;color:#cfd0c8}
+    .hero-proof li:before{content:"✳";color:var(--green);font-size:13px}
+    .hero-art{position:relative;min-height:460px;display:grid;place-items:center}
+    .orbit{position:absolute;width:min(38vw,450px);aspect-ratio:1;border:1px solid rgba(146,255,0,.24);border-radius:50%;box-shadow:0 0 120px rgba(146,255,0,.05),inset 0 0 80px rgba(146,255,0,.04);animation:spin 60s linear infinite}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(245,244,239,.12);border-radius:50%;inset:10%}
+    .orbit:after{inset:22%;border-color:rgba(146,255,0,.25);border-style:dashed}
+    .orbit i{position:absolute;top:-4px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--green);box-shadow:0 0 16px var(--green)}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .hero-eye{position:relative;width:min(34vw,410px);filter:drop-shadow(0 0 28px rgba(146,255,0,.16));animation:float 6s ease-in-out infinite}
+    .hero-eye #iris{transition:transform .15s linear}
+    @keyframes float{50%{transform:translateY(-10px)}}
+    .hero-stamp{position:absolute;right:2%;bottom:24px;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;color:var(--green)}
+    .hero-stamp svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+    .hero-stamp b{font:400 30px var(--goth)}
+    .hero-foot{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);width:min(calc(100% - var(--gutter)*2),var(--wrap));display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+    .scroll-cue{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .scroll-cue i{position:relative;width:22px;height:34px;border:1px solid var(--line-strong);border-radius:12px}
+    .scroll-cue i:after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:var(--green);animation:cue 1.8s var(--ease) infinite}
+    @keyframes cue{60%{transform:translateY(10px);opacity:0}100%{opacity:0}}
+    .hero-foot .tag{color:var(--green)}
+
+    /* ---------- Ticker ---------- */
+    .ticker{overflow:hidden;background:var(--green);color:var(--black);transform:rotate(-1.2deg) scale(1.03);position:relative;z-index:2}
+    .ticker-track{display:flex;width:max-content;animation:marquee 30s linear infinite}
+    .ticker:hover .ticker-track{animation-play-state:paused}
+    .ticker span{font:800 24px/1 var(--display);letter-spacing:.06em;text-transform:uppercase;padding:14px 22px;white-space:nowrap}
+    .ticker span:after{content:"✳";margin-left:44px}
+    @keyframes marquee{to{transform:translateX(-50%)}}
+
+    /* ---------- Sections ---------- */
+    section{padding:128px 0}
+    .light{background:var(--white);color:var(--black)}
+    .light .eyebrow{color:var(--green-ink)}
+    .light .subhead{color:#55574f}
+
+    /* Styles */
+    .style-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .style-card{position:relative;min-height:400px;overflow:hidden;padding:22px;background:#20211d;color:var(--white);text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;isolation:isolate;border-radius:4px;cursor:pointer;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+    .style-card:before{content:"";position:absolute;inset:0;z-index:-2;background:var(--image);transition:transform .8s var(--ease)}
+    .style-card:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.88))}
+    .style-card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(0,0,0,.55)}
+    .style-card:hover:before{transform:scale(1.08)}
+    .style-card:nth-child(1){--image:radial-gradient(ellipse at 65% 37%,#77745d,#33332b 42%,#12130f 76%)}
+    .style-card:nth-child(2){--image:radial-gradient(ellipse at 45% 40%,#766b5e,#30302a 44%,#12130f 77%)}
+    .style-card:nth-child(3){--image:radial-gradient(ellipse at 59% 35%,#776c56,#353229 42%,#10110f 78%)}
+    .style-card:nth-child(4){--image:radial-gradient(ellipse at 60% 40%,#686860,#31322c 46%,#12130f 78%)}
+    .style-top{display:flex;justify-content:space-between;align-items:center}
+    .style-no{font:700 11px var(--body);color:var(--green);letter-spacing:.18em}
+    .style-tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(245,244,239,.6);border:1px solid rgba(245,244,239,.22);border-radius:999px;padding:4px 10px}
+    .style-symbol{position:absolute;inset:42% auto auto 50%;transform:translate(-50%,-50%);width:56%;color:rgba(245,244,239,.78);transition:transform .6s var(--ease),color .4s}
+    .style-card:hover .style-symbol{transform:translate(-50%,-56%) rotate(-8deg) scale(.92);color:var(--green)}
+    .style-title{display:block;font:800 36px/.9 var(--display);text-transform:uppercase}
+    .style-desc{display:block;max-height:0;opacity:0;overflow:hidden;font-size:13px;line-height:1.5;color:#d2d3cb;transition:max-height .5s var(--ease),opacity .4s,margin .5s var(--ease)}
+    .style-card:hover .style-desc,.style-card:focus-visible .style-desc{max-height:80px;opacity:1;margin-top:10px}
+    .style-bottom{display:flex;align-items:end;justify-content:space-between;gap:14px}
+    .arrow{flex:none;width:40px;height:40px;border:1px solid rgba(255,255,255,.4);border-radius:50%;display:grid;place-items:center;color:var(--green);font-size:16px;transition:background .3s,color .3s,transform .4s var(--ease),border-color .3s}
+    .style-card:hover .arrow{background:var(--green);color:var(--black);border-color:var(--green);transform:rotate(45deg)}
+    .styles-note{display:flex;align-items:center;gap:10px;margin-top:28px;color:#6a6c64;font-size:13px}
+    .styles-note b{color:var(--black);font-weight:600}
+
+    /* Manifesto */
+    .manifesto{position:relative;overflow:hidden}
+    .manifesto:after{content:"OV";position:absolute;right:-30px;top:40px;font:900 300px/.8 var(--display);color:rgba(255,255,255,.025);pointer-events:none}
+    .manifesto-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:center}
+    .manifesto-mark{width:min(100%,380px);color:var(--green);margin:auto}
+    .manifesto-copy h2{font:800 clamp(50px,8vw,96px)/.88 var(--display);text-transform:uppercase;margin:20px 0 26px;letter-spacing:-.02em}
+    .manifesto-copy h2 em{color:var(--green);font:400 .9em var(--goth);text-transform:none}
+    .manifesto-copy p{max-width:560px;color:var(--muted);font-size:18px;margin:0 0 30px;text-wrap:pretty}
+    .values{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:0 0 36px;padding:0;list-style:none;border-top:1px solid var(--line)}
+    .values li{padding:20px 18px 0 0}
+    .values b{display:block;font:800 20px/1 var(--display);text-transform:uppercase;letter-spacing:.02em;margin-bottom:6px}
+    .values span{color:var(--muted2);font-size:13px;line-height:1.45;display:block}
+
+    /* Team */
+    .team{background:var(--black2)}
+    .team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .artist{min-width:0;display:flex;flex-direction:column}
+    .portrait{position:relative;aspect-ratio:.82;background:linear-gradient(145deg,#2d2e29,#171814);overflow:hidden;display:grid;place-items:center;border-radius:4px}
+    .portrait:before{content:"";position:absolute;inset:7%;border:1px solid rgba(146,255,0,.2);transition:inset .5s var(--ease),border-color .4s}
+    .artist:hover .portrait:before{inset:4%;border-color:rgba(146,255,0,.5)}
+    .portrait svg{width:74%;height:74%;color:rgba(245,244,239,.6);transition:color .4s,transform .6s var(--ease)}
+    .artist:hover .portrait svg{color:var(--green);transform:scale(1.05)}
+    .portrait .num{position:absolute;top:18px;left:20px;color:var(--green);font-size:11px;letter-spacing:.16em}
+    .portrait .soon{position:absolute;left:20px;bottom:16px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);background:rgba(11,12,10,.6);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+    .artist-info{padding:20px 2px 0;display:flex;flex-direction:column;flex:1}
+    .artist-info h3{font:400 30px/1 var(--goth);margin:0 0 6px}
+    .artist-info p{color:var(--muted);font-size:13px;margin:0}
+    .artist-specialty{margin-top:14px;color:var(--green);font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+    .artist-pick{margin-top:18px;display:flex;align-items:center;justify-content:space-between;width:100%;min-height:46px;padding:0 16px;background:transparent;border:1px solid var(--line-strong);border-radius:999px;color:var(--white);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+    .artist-pick:hover{background:var(--green);color:var(--black);border-color:var(--green)}
+
+    /* Process */
+    .process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:step}
+    .process{position:relative;padding:32px;min-height:280px;border:1px solid var(--line);border-radius:4px;display:flex;flex-direction:column;transition:border-color .4s,background .4s}
+    .process:hover{border-color:var(--line-strong);background:rgba(245,244,239,.02)}
+    .process .count{display:flex;justify-content:space-between;align-items:center;color:var(--green);font:800 13px var(--display);letter-spacing:.14em}
+    .process .big{font:900 92px/.8 var(--display);color:transparent;-webkit-text-stroke:1px rgba(245,244,239,.22);margin-top:auto;padding-top:36px;letter-spacing:-.03em}
+    .process h3{font:800 32px/.95 var(--display);text-transform:uppercase;margin:18px 0 10px}
+    .process p{margin:0;color:var(--muted);font-size:14px}
+    .process.hl{background:var(--green);color:var(--black);border-color:var(--green)}
+    .process.hl .count,.process.hl p{color:#27320f}
+    .process.hl .big{-webkit-text-stroke-color:rgba(11,12,10,.35)}
+    .process-ico{width:42px;height:42px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center;font-size:16px}
+
+    /* FAQ */
+    .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+    .faq-aside{position:sticky;top:calc(var(--header) + 40px)}
+    .faq-aside .subhead{margin-top:24px}
+    .faq-aside .btn{margin-top:30px}
+    .faq-list{border-top:1px solid #cfd0c7}
+    .faq-list details{border-bottom:1px solid #cfd0c7}
+    .faq-list summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:26px 0;cursor:pointer;font:700 clamp(21px,2.3vw,27px)/1.1 var(--display);text-transform:uppercase;letter-spacing:.01em;transition:color .2s}
+    .faq-list summary::-webkit-details-marker{display:none}
+    .faq-list summary:hover{color:var(--green-ink)}
+    .faq-list summary i{flex:none;position:relative;width:38px;height:38px;border:1px solid #bfc0b7;border-radius:50%;transition:background .3s,border-color .3s,transform .4s var(--ease)}
+    .faq-list summary i:before,.faq-list summary i:after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:currentColor;transform:translate(-50%,-50%)}
+    .faq-list summary i:after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .4s var(--ease)}
+    .faq-list details[open] summary i{background:var(--black);border-color:var(--black);color:var(--green);transform:rotate(180deg)}
+    .faq-list details[open] summary i:after{transform:translate(-50%,-50%) rotate(0)}
+    .faq-list .ans{padding:0 60px 28px 0;color:#55574f;font-size:15px;max-width:640px}
+    .faq-list .ans p{margin:0}
+
+    /* Visit */
+    .visit{background:var(--black2)}
+    .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:stretch}
+    .visit .subhead{margin-top:24px}
+    .visit-card{margin-top:36px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr}
+    .visit-card>div{padding:24px 20px 0 0}
+    .visit-card small{display:block;color:var(--muted2);font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+    .visit-card strong{display:block;margin-top:8px;font-size:15px;font-weight:500;line-height:1.45}
+    .copy-btn{margin-top:10px;display:inline-flex;align-items:center;gap:7px;padding:0;background:none;border:0;color:var(--green);font-size:12px;font-weight:600;letter-spacing:.06em;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+    .visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+    .map-card{position:relative;min-height:420px;background:#1b1d18;overflow:hidden;display:grid;place-items:center;color:var(--green);text-decoration:none;border-radius:4px;border:1px solid var(--line)}
+    .map-lines{position:absolute;inset:-20%;opacity:.4;background:repeating-linear-gradient(34deg,transparent 0 38px,#7b8171 39px 41px,transparent 42px 72px),repeating-linear-gradient(112deg,transparent 0 55px,#686e61 56px 58px,transparent 59px 93px);transition:transform 1.4s var(--ease)}
+    .map-card:hover .map-lines{transform:scale(1.06) rotate(-1deg)}
+    .map-lines:before{content:"";position:absolute;left:48%;top:35%;height:68%;width:2px;background:var(--green);transform:rotate(40deg);box-shadow:0 0 14px var(--green)}
+    .pin-wrap{position:relative;display:grid;justify-items:center;gap:14px}
+    .pulse{position:relative;width:18px;height:18px;border-radius:50%;background:var(--green);box-shadow:0 0 0 6px rgba(146,255,0,.2)}
+    .pulse:before,.pulse:after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid var(--green);animation:radar 2.6s var(--ease) infinite}
+    .pulse:after{animation-delay:1.3s}
+    @keyframes radar{to{inset:-46px;opacity:0}}
+    .pin{order:-1;position:relative;background:var(--green);color:var(--black);padding:14px 20px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-radius:2px}
+    .pin:after{content:"";position:absolute;left:50%;bottom:-8px;border:9px solid transparent;border-top-color:var(--green);border-bottom:0;transform:translateX(-50%)}
+    .map-cta{position:absolute;left:20px;right:20px;bottom:18px;display:flex;justify-content:space-between;color:var(--white);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    .map-cta span:first-child{color:var(--muted)}
+
+    /* Contact */
+    .contact{padding:120px 0}
+    .contact-box{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;background:var(--green);color:var(--black);border-radius:6px;overflow:hidden}
+    .contact-intro{padding:56px;display:flex;flex-direction:column}
+    .contact-intro .eyebrow{color:#344b11}
+    .contact-intro h2{font:900 clamp(60px,8vw,108px)/.8 var(--display);text-transform:uppercase;margin:20px 0 24px;letter-spacing:-.03em}
+    .contact-intro h2 em{font:400 .82em var(--goth);text-transform:none}
+    .contact-intro p{margin:0;max-width:380px;color:#2a3810;font-size:16px}
+    .contact-steps{margin:auto 0 0;padding:36px 0 0;list-style:none;display:grid;gap:12px}
+    .contact-steps li{display:flex;gap:14px;align-items:center;font-size:14px;font-weight:500}
+    .contact-steps li span{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;border:1px solid rgba(11,12,10,.4);font:700 12px var(--display)}
+    .contact-direct{margin-top:22px;font-size:13px;color:#2a3810}
+    .contact-direct a{font-weight:700;color:var(--black)}
+    form.idea{background:var(--black);color:var(--white);padding:48px;display:grid;gap:22px;align-content:start;position:relative}
+    .field{display:grid;gap:9px;min-width:0}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .field>label,.field legend{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#cfd0c8;padding:0}
+    .field legend{margin-bottom:9px}
+    .field .opt{color:var(--muted2);font-weight:500;letter-spacing:.08em;text-transform:none}
+    fieldset{border:0;margin:0;padding:0;min-width:0}
+    .input{width:100%;min-height:52px;padding:14px 16px;background:var(--black3);border:1px solid var(--line);border-radius:4px;font-size:15px;outline:none;transition:border-color .2s,background .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
+    .input::placeholder{color:#6e7068}
+    .input:hover{border-color:var(--line-strong)}
+    .input:focus{border-color:var(--green);background:#1e1f1a;box-shadow:0 0 0 3px rgba(146,255,0,.14)}
+    textarea.input{min-height:120px;resize:vertical;line-height:1.5}
+    select.input{background-image:linear-gradient(45deg,transparent 50%,var(--green) 50%),linear-gradient(135deg,var(--green) 50%,transparent 50%);background-position:calc(100% - 22px) 23px,calc(100% - 17px) 23px;background-size:5px 5px;background-repeat:no-repeat;padding-right:44px;cursor:pointer}
+    select.input option{background:var(--black)}
+    .field.err .input{border-color:#ff6b5b;box-shadow:0 0 0 3px rgba(255,107,91,.12)}
+    .hint{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted2)}
+    .err-msg{display:none;color:#ff8a7d;font-size:12px}
+    .field.err .err-msg{display:block}
+    .chips{display:flex;flex-wrap:wrap;gap:8px}
+    .chips label{position:relative;cursor:pointer}
+    .chips input{position:absolute;opacity:0;inset:0;cursor:pointer}
+    .chips span{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--line-strong);border-radius:999px;font-size:13px;color:#d3d4cc;transition:background .2s,color .2s,border-color .2s}
+    .chips label:hover span{border-color:var(--white);color:var(--white)}
+    .chips input:checked+span{background:var(--green);border-color:var(--green);color:var(--black);font-weight:600}
+    .chips input:focus-visible+span{outline:2px solid var(--green);outline-offset:3px}
+    .form-foot{display:grid;gap:12px;margin-top:4px}
+    .form-foot small{color:var(--muted2);font-size:12px;text-align:center}
+    .sent{position:absolute;inset:0;background:var(--black);padding:48px;display:none;flex-direction:column;justify-content:center;gap:16px}
+    .sent.show{display:flex;animation:fade .5s var(--ease)}
+    @keyframes fade{from{opacity:0;transform:translateY(10px)}}
+    .sent .check{width:64px;height:64px;border-radius:50%;background:var(--green);color:var(--black);display:grid;place-items:center;font-size:28px}
+    .sent h3{font:800 46px/.9 var(--display);text-transform:uppercase;margin:10px 0 0}
+    .sent p{color:var(--muted);margin:0;max-width:400px}
+    .sent .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+
+    /* Footer */
+    footer{padding:80px 0 40px;border-top:1px solid var(--line);position:relative;overflow:hidden}
+    .footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:60px}
+    .footer-top p{color:var(--muted);font-size:14px;max-width:300px;margin:18px 0 0}
+    .footer-col h4{margin:0 0 16px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted2);font-weight:700}
+    .footer-col a,.footer-col span{display:block;color:#d0d1c9;text-decoration:none;font-size:14px;padding:5px 0}
+    .footer-col a:hover{color:var(--green)}
+    .footer-giant{font:900 clamp(80px,17vw,250px)/.75 var(--display);letter-spacing:-.05em;text-transform:uppercase;color:transparent;-webkit-text-stroke:1px rgba(245,244,239,.12);white-space:nowrap;margin:0 0 30px;user-select:none}
+    .footer-bottom{display:flex;justify-content:space-between;gap:20px;color:var(--muted2);font-size:12px;border-top:1px solid var(--line);padding-top:24px}
+    .to-top{color:var(--muted);text-decoration:none}
+    .to-top:hover{color:var(--green)}
+
+    /* Mobile sticky CTA + toast */
+    .m-cta{display:none}
+    .toast{position:fixed;left:50%;bottom:28px;z-index:60;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--white);color:var(--black);padding:12px 20px;border-radius:999px;font-size:14px;font-weight:600;box-shadow:0 20px 40px -10px rgba(0,0,0,.5);transition:opacity .3s,transform .3s var(--ease)}
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+
+    /* ---------- Responsive ---------- */
+    @media(max-width:1024px){
+      .nav-links a:not(.btn){padding:10px 9px}
+      .contact-box{grid-template-columns:1fr}
+      .contact-steps{padding-top:28px}
+    }
+    @media(max-width:900px){
+      .hero-grid{grid-template-columns:1fr .8fr;gap:16px}
+      .style-grid,.team-grid{grid-template-columns:repeat(2,1fr)}
+      .style-card{min-height:340px}
+      .style-desc{max-height:80px;opacity:1;margin-top:10px}
+      .manifesto-grid,.faq-grid{grid-template-columns:1fr;gap:40px}
+      .manifesto-mark{width:280px}
+      .faq-aside{position:static}
+      .process-grid{grid-template-columns:1fr}
+      .process{min-height:0}
+      .process .big{position:absolute;right:28px;top:24px;padding:0;font-size:64px}
+      .footer-top{grid-template-columns:1fr 1fr}
+      .footer-top>div:first-child{grid-column:1/-1}
+    }
+    @media(max-width:760px){
+      :root{--gutter:18px;--header:68px}
+      .menu{display:block}
+      .nav-cta{display:none}
+      .nav-links{position:fixed;top:0;left:0;width:100vw;height:100vh;height:100dvh;overflow-y:auto;z-index:1;padding:calc(var(--header) + 30px) var(--gutter) 40px;background:var(--black);flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;opacity:0;visibility:hidden;transition:opacity .35s var(--ease),visibility .35s}
+      .nav-links.open{opacity:1;visibility:visible}
+      .nav-links a:not(.btn){display:flex;align-items:baseline;gap:16px;padding:16px 0;border-radius:0;border-bottom:1px solid var(--line);font:800 44px/1 var(--display);letter-spacing:-.01em;color:var(--white);transform:translateY(20px);opacity:0;transition:transform .5s var(--ease),opacity .5s,color .2s}
+      .nav-links a:not(.btn):hover{background:none;color:var(--green)}
+      .nav-links a .n{display:inline;font:700 12px var(--body);color:var(--green);letter-spacing:.1em}
+      .nav-links a[aria-current="true"]:after{display:none}
+      .nav-links.open a{transform:none;opacity:1}
+      .nav-links.open a:nth-child(2){transition-delay:.05s}.nav-links.open a:nth-child(3){transition-delay:.1s}.nav-links.open a:nth-child(4){transition-delay:.15s}.nav-links.open a:nth-child(5){transition-delay:.2s}
+      .nav-links .btn{display:flex;margin-top:32px}
+      header.menu-open{background:var(--black)}
+      .hero{min-height:auto;padding:44px 0 110px}
+      .hero-grid{grid-template-columns:1fr}
+      .hero h1{font-size:clamp(84px,24vw,140px)}
+      .hero-copy{font-size:16px}
+      .hero-actions .btn{flex:1 1 auto}
+      .hero-art{min-height:300px;margin-top:10px;order:-1;display:none}
+      .hero-proof{gap:10px 20px;margin-top:32px}
+      .hero-foot{bottom:22px;font-size:9px}
+      .section-head{align-items:start;flex-direction:column;gap:20px;margin-bottom:36px}
+      .display{font-size:clamp(56px,16vw,88px)}
+      section{padding:88px 0}
+      .style-grid{grid-template-columns:1fr;gap:10px}
+      .style-card{min-height:250px;padding:20px}
+      .style-symbol{width:34%;inset:44% 8% auto auto;transform:translateY(-50%)}
+      .style-card:hover .style-symbol{transform:translateY(-55%) rotate(-8deg)}
+      .style-title{font-size:32px}
+      .manifesto-mark{width:200px;margin:0}
+      .manifesto-copy h2{font-size:clamp(54px,15vw,74px)}
+      .manifesto-copy p{font-size:16px}
+      .values{grid-template-columns:1fr}
+      .values li{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+      .values b{margin:0}
+      .team-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(var(--gutter)*-1);padding:0 var(--gutter) 8px;scrollbar-width:none}
+      .team-grid::-webkit-scrollbar{display:none}
+      .artist{flex:0 0 76%;scroll-snap-align:start}
+      .swipe-hint{display:flex!important}
+      .process{padding:26px}
+      .process h3{font-size:28px}
+      .faq-list .ans{padding-right:0}
+      .visit-grid{grid-template-columns:1fr;gap:36px}
+      .visit-card{grid-template-columns:1fr}
+      .visit-actions .btn{flex:1 1 auto}
+      .map-card{min-height:300px}
+      .contact{padding:60px 0 100px}
+      .contact-box{margin-inline:calc(var(--gutter)*-1);border-radius:0}
+      .contact-intro{padding:44px var(--gutter) 36px}
+      .contact-intro h2{font-size:clamp(64px,19vw,90px)}
+      form.idea,.sent{padding:36px var(--gutter)}
+      .row{grid-template-columns:1fr}
+      .footer-top{grid-template-columns:1fr;gap:32px;padding-bottom:40px}
+      .footer-bottom{flex-direction:column}
+      .m-cta{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:25;display:flex;transform:translateY(140%);transition:transform .45s var(--ease)}
+      .m-cta.show{transform:none}
+      .m-cta .btn{width:100%;box-shadow:0 18px 40px -12px rgba(0,0,0,.7)}
+      footer{padding-bottom:110px}
+      .toast{bottom:96px}
+    }
+    .swipe-hint{display:none;align-items:center;gap:10px;margin-top:18px;color:var(--muted);font-size:12px;letter-spacing:.08em}
+    @media(prefers-reduced-motion:reduce){
+      *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+      .js .reveal{opacity:1;transform:none}
+      .js .hero h1 .line>span{transform:none}
+    }
+  </style>
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header id="header">
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="One Vision Tattoo, inicio">
+        <svg class="brand-icon" viewBox="0 0 120 64" fill="none" aria-hidden="true"><path d="M7 34C23 14 40 6 60 7c21 1 38 11 53 26-15 14-32 23-53 24C39 58 21 48 7 34Z" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M28 12c17-10 44-9 62 0M27 53c18 11 47 10 66 0" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M60 18c10 0 17 7 17 16s-7 16-17 16-17-7-17-16 7-16 17-16Z" stroke="currentColor" stroke-width="4"/><path d="M60 26c5 0 9 4 9 8s-4 8-9 8-9-4-9-8 4-8 9-8Z" fill="currentColor"/><path d="M60 27c-3 3-3 7 0 10 3-3 3-7 0-10Z" fill="#0b0c0a"/></svg>
+        <span class="brand-name">One Vision<small>TATTOO STUDIO</small></span>
+      </a>
+      <nav class="nav-links" id="nav" aria-label="Navegación principal">
+        <a href="#estilos"><span class="n">01</span>Estilos</a>
+        <a href="#equipo"><span class="n">02</span>Artistas</a>
+        <a href="#proceso"><span class="n">03</span>Proceso</a>
+        <a href="#faq"><span class="n">04</span>Dudas</a>
+        <a href="#estudio"><span class="n">05</span>Estudio</a>
+        <a class="btn nav-cta" href="#contacto">Cuéntanos tu idea <span class="ico" aria-hidden="true">↗</span></a>
+      </nav>
+      <button class="menu" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="chip"><span class="dot" aria-hidden="true"></span>Estudio de tatuajes · Monterrey, N.L.</span>
+          <h1>
+            <span class="line"><span>One</span></span>
+            <span class="line"><span class="vision">Vision</span></span>
+            <span class="line"><span class="tattoo">Tinta con intención</span></span>
+          </h1>
+          <p class="hero-copy reveal" style="--d:3">Una idea. Cuatro miradas. Una pieza que se queda contigo. Encuentra al artista que conecta con tu visión.</p>
+          <div class="hero-actions reveal" style="--d:4">
+            <a class="btn" href="#contacto">Cuéntanos tu idea <span class="ico" aria-hidden="true">↗</span></a>
+            <a class="btn ghost" href="#equipo">Conoce al equipo <span class="ico" aria-hidden="true">↘</span></a>
+          </div>
+          <ul class="hero-proof reveal" style="--d:5">
+            <li>Diseño hecho para ti</li>
+            <li>Cuatro artistas, cuatro estilos</li>
+            <li>Te orientamos desde el primer mensaje</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit"><i></i></div>
+          <svg class="hero-eye" id="eye" viewBox="0 0 400 220" fill="none"><path d="M18 111C76 40 132 17 202 18c69 1 128 27 180 92-52 63-111 89-180 90-70 1-128-22-184-89Z" stroke="#92ff00" stroke-width="10" stroke-linejoin="round"/><path d="M86 55c34-28 79-40 119-39 43 1 82 14 112 39M86 165c34 28 79 40 119 39 43-1 82-14 112-39" stroke="#92ff00" stroke-width="7" stroke-linecap="round"/><g id="iris"><path d="M203 52c38 0 66 27 66 60s-28 60-66 60-66-27-66-60 28-60 66-60Z" stroke="#92ff00" stroke-width="9"/><path d="M204 81c20 0 34 14 34 31s-14 31-34 31-34-14-34-31 14-31 34-31Z" fill="#92ff00"/><path d="M204 81c-11 11-11 23 0 34 11-11 11-23 0-34Z" fill="#0b0c0a"/></g></svg>
+          <div class="hero-stamp">
+            <svg viewBox="0 0 112 112"><defs><path id="circ" d="M56 56m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="56" cy="56" r="55" stroke="currentColor" fill="none"/><text fill="currentColor" font-size="9.5" letter-spacing="3.2" font-family="DM Sans,Arial" font-weight="700"><textPath href="#circ">VISIÓN PROPIA ✳ TINTA REAL ✳ MTY ✳</textPath></text></svg>
+            <b>✳</b>
+          </div>
+        </div>
+      </div>
+      <div class="hero-foot">
+        <a class="scroll-cue" href="#estilos"><i aria-hidden="true"></i>Desliza</a>
+        <span class="tag">Tu piel. Tu historia.</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Tu piel, tu historia</span><span>Visión propia</span><span>Tinta con intención</span><span>Hecho a tu manera</span><span>Tu piel, tu historia</span><span>Visión propia</span><span>Tinta con intención</span><span>Hecho a tu manera</span></div></div>
+
+    <!-- ESTILOS -->
+    <section class="light" id="estilos">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="reveal"><div class="eyebrow"><span class="idx">01</span>Encuentra tu lenguaje</div><h2 class="display">Hecho a<span class="serif">tu manera</span></h2></div>
+          <p class="subhead reveal" style="--d:1">Cada artista tiene una forma distinta de llevar una idea a la piel. Elige la ruta que más te late y la añadimos a tu solicitud.</p>
+        </div>
+        <div class="style-grid">
+          <a class="style-card reveal" href="#contacto" data-style="Tradicional" style="--d:0">
+            <span class="style-top"><span class="style-no">01</span><span class="style-tag">Clásico</span></span>
+            <svg class="style-symbol" viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M50 8 61 38 92 38 67 57 77 89 50 70 23 89 33 57 8 38 39 38Z" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="50" r="14" stroke="currentColor" stroke-width="2"/></svg>
+            <span class="style-bottom"><span><span class="style-title">Tradicional</span><span class="style-desc">Líneas firmes, color sólido y símbolos que aguantan el paso del tiempo.</span></span><span class="arrow" aria-hidden="true">↗</span></span>
+          </a>
+          <a class="style-card reveal" href="#contacto" data-style="Línea fina" style="--d:1">
+            <span class="style-top"><span class="style-no">02</span><span class="style-tag">Delicado</span></span>
+            <svg class="style-symbol" viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M50 90C12 62 12 30 32 27 42 26 50 34 50 40 50 34 58 26 68 27 88 30 88 62 50 90Z" stroke="currentColor" stroke-width="1.2"/><path d="M50 40v40M28 47l20 5m24-5-20 5" stroke="currentColor" stroke-width="1"/></svg>
+            <span class="style-bottom"><span><span class="style-title">Línea fina</span><span class="style-desc">Trazos delicados y detalle mínimo para piezas sutiles y elegantes.</span></span><span class="arrow" aria-hidden="true">↗</span></span>
+          </a>
+          <a class="style-card reveal" href="#contacto" data-style="Realismo" style="--d:2">
+            <span class="style-top"><span class="style-no">03</span><span class="style-tag">Detalle</span></span>
+            <svg class="style-symbol" viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M6 50Q50 10 94 50 50 90 6 50Z" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="50" r="16" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="50" r="6" fill="currentColor"/><path d="M13 50h12m50 0h12" stroke="currentColor" stroke-width="1"/></svg>
+            <span class="style-bottom"><span><span class="style-title">Realismo</span><span class="style-desc">Sombras, texturas y profundidad para retratos y escenas con vida.</span></span><span class="arrow" aria-hidden="true">↗</span></span>
+          </a>
+          <a class="style-card reveal" href="#contacto" data-style="Blackwork" style="--d:3">
+            <span class="style-top"><span class="style-no">04</span><span class="style-tag">Contraste</span></span>
+            <svg class="style-symbol" viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M50 7 56 41 87 21 67 51 96 61 64 63 76 94 53 70 35 98 41 66 10 77 34 56 6 39 39 43Z" stroke="currentColor" stroke-width="3"/><circle cx="51" cy="52" r="10" stroke="currentColor" stroke-width="3"/></svg>
+            <span class="style-bottom"><span><span class="style-title">Blackwork</span><span class="style-desc">Negro sólido, contraste y geometría con presencia total.</span></span><span class="arrow" aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+        <p class="styles-note reveal">✳ <span>¿No sabes cuál elegir? <b>No pasa nada</b> — cuéntanos tu idea y te recomendamos el estilo.</span></p>
+      </div>
+    </section>
+
+    <!-- MANIFIESTO -->
+    <section class="manifesto">
+      <div class="wrap manifesto-grid">
+        <svg class="manifesto-mark reveal" viewBox="0 0 400 220" fill="none" role="img" aria-label="Símbolo del ojo de One Vision"><path d="M18 111C76 40 132 17 202 18c69 1 128 27 180 92-52 63-111 89-180 90-70 1-128-22-184-89Z" stroke="currentColor" stroke-width="10" stroke-linejoin="round"/><path d="M86 55c34-28 79-40 119-39 43 1 82 14 112 39M86 165c34 28 79 40 119 39 43-1 82-14 112-39" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path d="M203 52c38 0 66 27 66 60s-28 60-66 60-66-27-66-60 28-60 66-60Z" stroke="currentColor" stroke-width="9"/><path d="M204 81c20 0 34 14 34 31s-14 31-34 31-34-14-34-31 14-31 34-31Z" fill="currentColor"/><path d="M204 81c-11 11-11 23 0 34 11-11 11-23 0-34Z" fill="#0b0c0a"/></svg>
+        <div class="manifesto-copy">
+          <div class="eyebrow reveal">La visión detrás de la tinta</div>
+          <h2 class="reveal" style="--d:1">Tu idea<br>merece <em>su forma.</em></h2>
+          <p class="reveal" style="--d:2">No vienes por un diseño cualquiera. Vienes con una historia, una referencia o una sensación. En One Vision la escuchamos primero y la convertimos en una pieza hecha para ti.</p>
+          <ul class="values reveal" style="--d:3">
+            <li><b>Escuchar</b><span>Tu historia va primero, antes que el trazo.</span></li>
+            <li><b>Diseñar</b><span>Una pieza pensada para ti y tu cuerpo.</span></li>
+            <li><b>Tatuar</b><span>Con la mano del artista que mejor la entiende.</span></li>
+          </ul>
+          <a href="#proceso" class="btn ghost reveal" style="--d:4">Así lo hacemos <span class="ico" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EQUIPO -->
+    <section class="team" id="equipo">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="reveal"><div class="eyebrow"><span class="idx">02</span>Cuatro artistas, cuatro visiones</div><h2 class="display">Conoce al<span class="serif">equipo</span></h2></div>
+          <p class="subhead reveal" style="--d:1">Cada pieza empieza por elegir a la persona indicada para tu idea. Elige a tu artista o déjanos ayudarte a encontrar tu match.</p>
+        </div>
+        <div class="team-grid">
+          <article class="artist reveal" style="--d:0"><div class="portrait"><span class="num">ARTISTA / 01</span><span class="soon">Portafolio pronto</span><svg viewBox="0 0 180 220" fill="none" aria-hidden="true"><circle cx="90" cy="70" r="39" stroke="currentColor" stroke-width="2"/><path d="M23 202c4-48 29-75 67-75s63 27 67 75" stroke="currentColor" stroke-width="2"/><path d="M51 63c6-31 28-46 50-37 16 6 25 23 24 42-17-4-30-14-39-28-8 15-20 22-35 23Z" stroke="currentColor" stroke-width="2"/><path d="M69 80h1m39 0h1" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="m83 96 7 5 8-5" stroke="currentColor" stroke-width="2"/></svg></div><div class="artist-info"><h3>Artista 01</h3><p>La mirada detrás de tu próxima pieza.</p><div class="artist-specialty">Estilo por confirmar</div><button class="artist-pick" type="button" data-artist="Artista 01">Quiero con este artista <span aria-hidden="true">→</span></button></div></article>
+          <article class="artist reveal" style="--d:1"><div class="portrait"><span class="num">ARTISTA / 02</span><span class="soon">Portafolio pronto</span><svg viewBox="0 0 180 220" fill="none" aria-hidden="true"><path d="M49 50c3-31 25-46 47-40 26 7 37 27 32 57l-4 27H55l-6-44Z" stroke="currentColor" stroke-width="2"/><path d="M24 202c4-48 29-75 67-75s63 27 67 75" stroke="currentColor" stroke-width="2"/><path d="M58 86c9 9 18 13 31 13s24-4 34-13" stroke="currentColor" stroke-width="2"/><path d="M70 79h1m39 0h1" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M83 107h16" stroke="currentColor" stroke-width="2"/></svg></div><div class="artist-info"><h3>Artista 02</h3><p>La mirada detrás de tu próxima pieza.</p><div class="artist-specialty">Estilo por confirmar</div><button class="artist-pick" type="button" data-artist="Artista 02">Quiero con este artista <span aria-hidden="true">→</span></button></div></article>
+          <article class="artist reveal" style="--d:2"><div class="portrait"><span class="num">ARTISTA / 03</span><span class="soon">Portafolio pronto</span><svg viewBox="0 0 180 220" fill="none" aria-hidden="true"><path d="M46 67c0-37 17-58 45-58 29 0 47 21 47 58l-8 53H54l-8-53Z" stroke="currentColor" stroke-width="2"/><path d="M24 202c4-48 29-75 67-75s63 27 67 75" stroke="currentColor" stroke-width="2"/><path d="M54 69c19 0 34-10 43-28 9 16 23 25 39 28" stroke="currentColor" stroke-width="2"/><path d="M70 82h1m39 0h1" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="m82 105 8 3 8-3" stroke="currentColor" stroke-width="2"/></svg></div><div class="artist-info"><h3>Artista 03</h3><p>La mirada detrás de tu próxima pieza.</p><div class="artist-specialty">Estilo por confirmar</div><button class="artist-pick" type="button" data-artist="Artista 03">Quiero con este artista <span aria-hidden="true">→</span></button></div></article>
+          <article class="artist reveal" style="--d:3"><div class="portrait"><span class="num">ARTISTA / 04</span><span class="soon">Portafolio pronto</span><svg viewBox="0 0 180 220" fill="none" aria-hidden="true"><path d="M49 54c4-32 23-46 42-46 26 0 43 19 43 50l-6 56H54l-5-60Z" stroke="currentColor" stroke-width="2"/><path d="M24 202c4-48 29-75 67-75s63 27 67 75" stroke="currentColor" stroke-width="2"/><path d="M56 59c13 4 24 1 35-9 11 10 23 13 36 9" stroke="currentColor" stroke-width="2"/><path d="M69 81h1m40 0h1" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M80 105c6-4 14-4 20 0" stroke="currentColor" stroke-width="2"/></svg></div><div class="artist-info"><h3>Artista 04</h3><p>La mirada detrás de tu próxima pieza.</p><div class="artist-specialty">Estilo por confirmar</div><button class="artist-pick" type="button" data-artist="Artista 04">Quiero con este artista <span aria-hidden="true">→</span></button></div></article>
+        </div>
+        <div class="swipe-hint" aria-hidden="true">← Desliza para ver a todo el equipo →</div>
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section id="proceso">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="reveal"><div class="eyebrow"><span class="idx">03</span>De la idea a la piel</div><h2 class="display">Todo empieza<span class="serif">con tu visión</span></h2></div>
+          <p class="subhead reveal" style="--d:1">Compartir tu idea y elegir artista es sencillo desde el primer mensaje. Así se ve el camino.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process reveal" style="--d:0"><div class="count">PASO 01 <span class="process-ico" aria-hidden="true">✎</span></div><h3>Cuéntanos tu idea</h3><p>Compártenos el concepto, la zona del cuerpo y las referencias que ya tienes.</p><div class="big" aria-hidden="true">01</div></article>
+          <article class="process hl reveal" style="--d:1"><div class="count">PASO 02 <span class="process-ico" aria-hidden="true">⇄</span></div><h3>Conectamos contigo</h3><p>Te orientamos para encontrar al artista cuyo estilo encaja mejor con tu visión.</p><div class="big" aria-hidden="true">02</div></article>
+          <article class="process reveal" style="--d:2"><div class="count">PASO 03 <span class="process-ico" aria-hidden="true">✳</span></div><h3>Le damos forma</h3><p>El artista conversa contigo sobre el diseño y los siguientes pasos de tu proyecto.</p><div class="big" aria-hidden="true">03</div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="light" id="faq">
+      <div class="wrap faq-grid">
+        <div class="faq-aside reveal">
+          <div class="eyebrow"><span class="idx">04</span>Antes de empezar</div>
+          <h2 class="display">Dudas<span class="serif">frecuentes</span></h2>
+          <p class="subhead">Si tu pregunta no está aquí, escríbenos. Preferimos resolverla antes de que llegues al estudio.</p>
+          <a class="btn dark" href="#contacto">Pregúntanos <span class="ico" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="faq-list reveal" style="--d:1">
+          <details open><summary>¿Necesito llegar con un diseño listo? <i aria-hidden="true"></i></summary><div class="ans"><p>No. Puedes traer una idea, una referencia o solo una sensación. El artista la desarrolla contigo hasta convertirla en una pieza propia.</p></div></details>
+          <details><summary>¿Cómo sé qué artista es para mí? <i aria-hidden="true"></i></summary><div class="ans"><p>Cuéntanos qué buscas y qué estilo te gusta. Te orientamos para encontrar al artista cuya forma de trabajar encaja mejor con tu visión.</p></div></details>
+          <details><summary>¿Qué información debo enviar? <i aria-hidden="true"></i></summary><div class="ans"><p>Lo ideal: tu idea, la zona del cuerpo, un tamaño aproximado y cualquier referencia visual. Con eso podemos darte una mejor orientación desde el primer mensaje.</p></div></details>
+          <details><summary>¿Puedo visitar el estudio antes? <i aria-hidden="true"></i></summary><div class="ans"><p>Claro. Escríbenos para organizar tu visita a Paseo de los Leones y conocer el espacio y al equipo.</p></div></details>
+          <details><summary>¿Cómo cuido mi tatuaje después? <i aria-hidden="true"></i></summary><div class="ans"><p>Al terminar tu sesión, tu artista te explica los cuidados que necesita tu pieza para que sane bien y se conserve como el primer día.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTUDIO -->
+    <section class="visit" id="estudio">
+      <div class="wrap visit-grid">
+        <div class="reveal">
+          <div class="eyebrow"><span class="idx">05</span>Ven a conocernos</div>
+          <h2 class="display">Monterrey<span class="serif">nos encuentra</span></h2>
+          <p class="subhead">Estamos en Paseo de los Leones. Escríbenos para compartir tu idea y organizar tu visita al estudio.</p>
+          <div class="visit-card">
+            <div><small>Dirección</small><strong>Paseo de los Leones 2330<br>64610 Monterrey, N.L.</strong><button class="copy-btn" type="button" data-copy="Paseo de los Leones 2330, 64610 Monterrey, N.L.">Copiar dirección</button></div>
+            <div><small>Escríbenos</small><strong><a href="mailto:hola@onevisiontattoo.com" style="text-decoration:none">hola@onevisiontattoo.com</a></strong><button class="copy-btn" type="button" data-copy="hola@onevisiontattoo.com">Copiar correo</button></div>
+          </div>
+          <div class="visit-actions">
+            <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=25.711334,-100.376816" target="_blank" rel="noopener noreferrer">Cómo llegar <span class="ico" aria-hidden="true">↗</span></a>
+            <a class="btn ghost" href="#contacto">Agendar visita <span class="ico" aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+        <a class="map-card reveal" style="--d:1" href="https://www.bing.com/maps?mepi=0~~Embedded~Address_Link&ty=18&q=One%20Visi%C3%B3n%20Tattoo&ss=ypid.YNE2E1BEAABE931687&ppois=25.711334228515625_-100.37681579589844_One%20Visi%C3%B3n%20Tattoo_YNE2E1BEAABE931687&cp=25.711334~-100.376816&v=2&sV=1&FORM=MPSRPL" target="_blank" rel="noopener noreferrer" aria-label="Abrir One Vision Tattoo en el mapa (nueva pestaña)">
+          <span class="map-lines"></span>
+          <span class="pin-wrap"><span class="pulse"></span><span class="pin">One Vision Tattoo</span></span>
+          <span class="map-cta"><span>25.7113° N · 100.3768° O</span><span>Abrir mapa ↗</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact" id="contacto">
+      <div class="wrap">
+        <div class="contact-box reveal">
+          <div class="contact-intro">
+            <div class="eyebrow">El siguiente paso empieza contigo</div>
+            <h2>¿Lo hacemos<br><em>realidad?</em></h2>
+            <p>Cuéntanos tu idea en menos de un minuto. Con estos datos te conectamos con el artista indicado.</p>
+            <ol class="contact-steps">
+              <li><span>1</span>Llena el formulario</li>
+              <li><span>2</span>Se abre tu correo con todo listo</li>
+              <li><span>3</span>Lo envías y te respondemos</li>
+            </ol>
+            <p class="contact-direct">¿Prefieres escribir directo? <a href="mailto:hola@onevisiontattoo.com">hola@onevisiontattoo.com</a></p>
+          </div>
+
+          <form class="idea" id="ideaForm" novalidate>
+            <div class="row">
+              <div class="field" id="f-name">
+                <label for="name">Tu nombre</label>
+                <input class="input" id="name" name="name" autocomplete="name" placeholder="¿Cómo te llamas?" required>
+                <span class="err-msg">Dinos cómo te llamas.</span>
+              </div>
+              <div class="field">
+                <label for="contact">Teléfono o Instagram <span class="opt">(opcional)</span></label>
+                <input class="input" id="contact" name="contact" placeholder="@tuusuario o 81…">
+              </div>
+            </div>
+
+            <div class="field" id="f-idea">
+              <label for="idea">Tu idea</label>
+              <textarea class="input" id="idea" name="idea" maxlength="600" placeholder="Ej. Una golondrina con flores, en línea fina, que recuerde a mi abuela…" required></textarea>
+              <div class="hint"><span class="err-msg">Cuéntanos un poco de tu idea.</span><span id="count" style="margin-left:auto">0 / 600</span></div>
+            </div>
+
+            <div class="row">
+              <div class="field">
+                <label for="zone">Zona del cuerpo</label>
+                <input class="input" id="zone" name="zone" placeholder="Antebrazo, espalda, costilla…">
+              </div>
+              <div class="field">
+                <label for="artist">Artista</label>
+                <select class="input" id="artist" name="artist">
+                  <option value="">Que me recomienden</option>
+                  <option>Artista 01</option><option>Artista 02</option><option>Artista 03</option><option>Artista 04</option>
+                </select>
+              </div>
+            </div>
+
+            <fieldset class="field">
+              <legend>Estilo</legend>
+              <div class="chips">
+                <label><input type="radio" name="style" value="Tradicional"><span>Tradicional</span></label>
+                <label><input type="radio" name="style" value="Línea fina"><span>Línea fina</span></label>
+                <label><input type="radio" name="style" value="Realismo"><span>Realismo</span></label>
+                <label><input type="radio" name="style" value="Blackwork"><span>Blackwork</span></label>
+                <label><input type="radio" name="style" value="No estoy seguro" checked><span>Aún no sé</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend>Tamaño aproximado</legend>
+              <div class="chips">
+                <label><input type="radio" name="size" value="Pequeño (menos de 8 cm)"><span>Pequeño</span></label>
+                <label><input type="radio" name="size" value="Mediano (8–15 cm)"><span>Mediano</span></label>
+                <label><input type="radio" name="size" value="Grande (más de 15 cm)"><span>Grande</span></label>
+                <label><input type="radio" name="size" value="No estoy seguro" checked><span>No sé</span></label>
+              </div>
+            </fieldset>
+
+            <div class="form-foot">
+              <button class="btn block" type="submit">Enviar mi idea <span class="ico" aria-hidden="true">↗</span></button>
+              <small>Se abrirá tu app de correo con el mensaje listo. Tus datos no se guardan en esta página.</small>
+            </div>
+
+            <div class="sent" id="sent" role="status" aria-live="polite">
+              <div class="check" aria-hidden="true">✓</div>
+              <h3>¡Tu idea está lista!</h3>
+              <p>Abrimos tu correo con el mensaje armado. Solo dale enviar. Si no se abrió, copia nuestro correo y escríbenos.</p>
+              <div class="acts">
+                <button class="btn" type="button" data-copy="hola@onevisiontattoo.com">Copiar correo <span class="ico" aria-hidden="true">⧉</span></button>
+                <button class="btn ghost" type="button" id="again">Editar mi idea <span class="ico" aria-hidden="true">↺</span></button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="#inicio"><span class="brand-name">One Vision<small>TATTOO STUDIO</small></span></a>
+          <p>Tatuaje de autor en Monterrey. Una idea, cuatro miradas, una pieza que se queda contigo.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explora</h4>
+          <a href="#estilos">Estilos</a><a href="#equipo">Artistas</a><a href="#proceso">Proceso</a><a href="#faq">Dudas frecuentes</a>
+        </div>
+        <div class="footer-col">
+          <h4>Estudio</h4>
+          <span>Paseo de los Leones 2330<br>64610 Monterrey, N.L.</span>
+          <a href="mailto:hola@onevisiontattoo.com">hola@onevisiontattoo.com</a>
+        </div>
+      </div>
+      <div class="footer-giant" aria-hidden="true">One Vision</div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> One Vision Tattoo · Monterrey, Nuevo León</span>
+        <a class="to-top" href="#inicio">Volver arriba ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="m-cta" id="mcta"><a class="btn" href="#contacto">Cuéntanos tu idea <span class="ico" aria-hidden="true">↗</span></a></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+  (() => {
+    const $ = (s, c = document) => c.querySelector(s);
+    const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const EMAIL = 'hola@onevisiontattoo.com';
+
+    $('#year').textContent = new Date().getFullYear();
+
+    /* Mobile menu */
+    const menu = $('#menu'), nav = $('#nav'), header = $('#header');
+    const setMenu = open => {
+      menu.setAttribute('aria-expanded', open);
+      menu.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      nav.classList.toggle('open', open);
+      header.classList.toggle('menu-open', open);
+      document.body.classList.toggle('lock', open);
+    };
+    menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
+    $$('a', nav).forEach(a => a.addEventListener('click', () => setMenu(false)));
+    addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+    matchMedia('(min-width: 761px)').addEventListener('change', e => e.matches && setMenu(false));
+
+    /* Scroll: header state + progress bar + mobile CTA */
+    const progress = $('#progress'), mcta = $('#mcta'), hero = $('.hero'), contact = $('#contacto');
+    let contactVisible = false;
+    const onScroll = () => {
+      const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+      header.classList.toggle('scrolled', y > 10);
+      progress.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
+      mcta.classList.toggle('show', y > hero.offsetHeight * .7 && !contactVisible);
+    };
+    addEventListener('scroll', onScroll, { passive: true });
+    new IntersectionObserver(([e]) => { contactVisible = e.isIntersecting; onScroll(); }, { threshold: .15 }).observe(contact);
+    onScroll();
+
+    /* Active nav link */
+    const links = $$('a[href^="#"]', nav).filter(a => !a.classList.contains('btn'));
+    const spy = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        links.forEach(a => a.toggleAttribute('aria-current', a.getAttribute('href') === '#' + e.target.id));
+        links.forEach(a => a.hasAttribute('aria-current') && a.setAttribute('aria-current', 'true'));
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    ['estilos', 'equipo', 'proceso', 'faq', 'estudio', 'contacto', 'inicio'].forEach(id => spy.observe(document.getElementById(id)));
+
+    /* Reveal on scroll */
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+    $$('.reveal').forEach(el => io.observe(el));
+
+    /* Eye follows the cursor */
+    const eye = $('#eye'), iris = $('#iris');
+    if (eye && !reduce && matchMedia('(pointer: fine)').matches) {
+      let tx = 0, ty = 0, cx = 0, cy = 0, raf;
+      addEventListener('pointermove', e => {
+        const r = eye.getBoundingClientRect();
+        const dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
+        const d = Math.hypot(dx, dy) || 1, k = Math.min(1, d / 500);
+        tx = dx / d * 34 * k; ty = dy / d * 18 * k;
+        if (!raf) raf = requestAnimationFrame(tick);
+      });
+      const tick = () => {
+        cx += (tx - cx) * .12; cy += (ty - cy) * .12;
+        iris.setAttribute('transform', `translate(${cx.toFixed(2)} ${cy.toFixed(2)})`);
+        raf = Math.abs(tx - cx) + Math.abs(ty - cy) > .05 ? requestAnimationFrame(tick) : null;
+      };
+    }
+
+    /* Toast + copy */
+    const toast = $('#toast'); let tt;
+    const say = msg => { toast.textContent = msg; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), 2200); };
+    $$('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(b.dataset.copy); say('Copiado ✓'); }
+      catch { say(b.dataset.copy); }
+    }));
+
+    /* Style cards & artist buttons prefill the form */
+    const form = $('#ideaForm');
+    const goForm = () => $('#contacto').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+    $$('[data-style]').forEach(card => card.addEventListener('click', e => {
+      e.preventDefault();
+      const r = $$('input[name="style"]', form).find(i => i.value === card.dataset.style);
+      if (r) r.checked = true;
+      goForm(); say(`Estilo: ${card.dataset.style}`);
+    }));
+    $$('[data-artist]').forEach(b => b.addEventListener('click', () => {
+      $('#artist').value = b.dataset.artist;
+      goForm(); say(`Artista: ${b.dataset.artist}`);
+    }));
+
+    /* Form */
+    const idea = $('#idea'), count = $('#count');
+    idea.addEventListener('input', () => count.textContent = `${idea.value.length} / 600`);
+    const req = [['name', 'f-name'], ['idea', 'f-idea']];
+    req.forEach(([id, f]) => $('#' + id).addEventListener('input', () => $('#' + f).classList.remove('err')));
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      let first = null;
+      req.forEach(([id, f]) => {
+        const el = $('#' + id), bad = !el.value.trim();
+        $('#' + f).classList.toggle('err', bad);
+        el.setAttribute('aria-invalid', bad);
+        if (bad && !first) first = el;
+      });
+      if (first) { first.focus(); return; }
+
+      const d = new FormData(form);
+      const v = k => (d.get(k) || '').toString().trim();
+      const lines = [
+        'Hola One Vision,', '',
+        `Me llamo ${v('name')}.`, '',
+        'MI IDEA', v('idea'), '',
+        `Zona del cuerpo: ${v('zone') || 'Por definir'}`,
+        `Tamaño aproximado: ${v('size')}`,
+        `Estilo: ${v('style')}`,
+        `Artista: ${v('artist') || 'Que me recomienden'}`,
+        v('contact') ? `Contacto: ${v('contact')}` : '', '',
+        'Adjunto referencias si las tengo. ¡Gracias!'
+      ].filter((l, i, a) => !(l === '' && a[i - 1] === ''));
+      const subject = `Mi idea para One Vision Tattoo — ${v('name')}`;
+      location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
+      $('#sent').classList.add('show');
+    });
+    $('#again').addEventListener('click', () => { $('#sent').classList.remove('show'); idea.focus(); });
+  })();
+  </script>
+</body>
+</html>
